@@ -24,6 +24,42 @@ I’m working through the first chapter. My next step is to finish the prerequis
 
 **Next milestone:** Finish the prerequisites chapter, explain the key ideas without notes and complete one focused exercise with a checkable result.
 
+
+### Deep Learning Course — ML Fundamentals
+
+- Reviewed KNN classification and regression.
+- Practiced Iris and Persian handwritten digit classification.
+- Reviewed image data types and uint8 overflow.
+- Explored stratified data splitting.
+- Reviewed the effect of K on model generalization.
+- Studied R² score interpretation.
+
+Key Takeaways:
+- Prevent data leakage during preprocessing.
+- Use validation data for hyperparameter selection.
+- Apply patient-level splitting in medical imaging.
+
+### Deep Learning Course — Introduction Completed
+
+- Reviewed generalization, overfitting and underfitting.
+- Studied linear regression and feature engineering.
+- Reviewed L1 and L2 vector norms.
+- Studied Ridge, Lasso and Elastic Net regularization.
+- Analyzed learning curves and model complexity.
+- Reviewed multiclass classification using One-vs-Rest.
+- Explored linear SVM decision boundaries.
+
+Key Takeaways:
+- Regularization controls model complexity.
+- L1 promotes sparsity, while L2 encourages smaller weights.
+- L2 regularization commonly uses the squared L2 norm.
+- Regularization strength should be tuned using validation data.
+- Multiclass decision scores are not necessarily probabilities.
+
+Status: Introduction completed.
+Next: Fundamentals of Artificial Neural Networks.
+
+
 <!-- Copy this template above the previous entry when a new milestone is reached.
 
 ### YYYY-MM-DD — Milestone title
